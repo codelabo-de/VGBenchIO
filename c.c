@@ -1,1 +1,1 @@
-Console.WriteLine("Hello, World!");
+Console.WriteLine("VGBench IOの世界へようこそ！");
